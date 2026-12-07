@@ -135,9 +135,9 @@ let str3 = str1 + str2;
 // console.log("1" + 2 + 2); => 122
 // console.log(1 + 2 + "2"); => 32
 
-// console.log((3+4) * 5 % 3) ;
+// console.log( (3+4) * 5 % 3) ; => not preferred always use paranthesis for clean code
 
-// console.log(+true) => not clean always should be clean and redable output as 1
+// console.log(+ true) => not clean always should be clean and redable output as 1
 
 // console.log(+"") => 0 as empty string is false 
 
